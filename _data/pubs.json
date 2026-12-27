@@ -15,8 +15,8 @@
         { "type": "hot", "label": "ESI Hot Paper (Top 0.1%)" },
         { "type": "highly-cited", "label": "ESI Highly Cited Paper (Top 1%)" }
       ],
-      "scholarId": "CxKy4lEAAAAJ:-nhnvRiOwuoC",
-      "citationCount": 362,
+      "scholarId": "CxKy4lEAAAAJ:CNPyR2KL9-0C",
+      "citationCount": 422,
       "links": [
         { "name": "PDF", "url": "https://arxiv.org/abs/2406.11519" },
         { "name": "Project", "url": "https://whu-sigma.github.io/HyperSIGMA/" },
@@ -34,8 +34,8 @@
       "image": "images/my_papers/MambaMoE.png",
       "doi": "https://arxiv.org/abs/2504.20509",
       "note": "Hyperspectral Image Classification | MoE",
-      "scholarId": "CxKy4lEAAAAJ:mUJArPsKIAAC",
-      "citationCount": 47,
+      "scholarId": "CxKy4lEAAAAJ:zwpXiJ37cpgC",
+      "citationCount": 65,
       "links": [
         { "name": "PDF", "url": "https://arxiv.org/abs/2504.20509" },
         { "name": "Code", "url": "https://github.com/YichuXu/MambaMoE" }
@@ -55,8 +55,8 @@
       "highlights": [
         { "type": "highly-cited", "label": "ESI Highly Cited Paper (Top 1%)" }
       ],
-      "scholarId": "CxKy4lEAAAAJ:oi2SiIJ9l4AC",
-      "citationCount": 180,
+      "scholarId": "CxKy4lEAAAAJ:c1e4I3QdEKYC",
+      "citationCount": 212,
       "links": [
         { "name": "PDF", "url": "https://arxiv.org/abs/2410.03171" },
         { "name": "Code", "url": "https://github.com/YichuXu/DSFormer" }
@@ -74,8 +74,8 @@
       "image": "images/my_papers/HGCNet.png",
       "doi": "https://doi.org/10.1109/TGRS.2026.3717086",
       "note": "Hyperspectral Image Classification",
-      "scholarId": "CxKy4lEAAAAJ:ziOE8S1-AIUC",
-      "citationCount": 2,
+      "scholarId": "CxKy4lEAAAAJ:wvYxNZNCP7wC",
+      "citationCount": 5,
       "links": [
         { "name": "PDF", "url": "https://ieeexplore.ieee.org/document/11625837/" },
         { "name": "Code", "url": "https://github.com/YichuXu/HGCNet" }
@@ -92,8 +92,8 @@
       "image": "images/my_papers/S3ANet.png",
       "doi": "https://ieeexplore.ieee.org/document/10478963",
       "note": "Adversarial Defense for HSI",
-      "scholarId": "CxKy4lEAAAAJ:Ade32sEp0pkC",
-      "citationCount": 45,
+      "scholarId": "CxKy4lEAAAAJ:A8cqit5AE6sC",
+      "citationCount": 47,
       "links": [
         { "name": "PDF", "url": "https://ieeexplore.ieee.org/document/10478963" },
         { "name": "Code", "url": "https://github.com/YichuXu/S3ANet" }
@@ -113,8 +113,8 @@
       "highlights": [
         { "type": "highly-cited", "label": "ESI Highly Cited Paper (Top 1%)" }
       ],
-      "scholarId": "CxKy4lEAAAAJ:VN7nJs4JPk0C",
-      "citationCount": 185,
+      "scholarId": "CxKy4lEAAAAJ:D_tqNUsBuKoC",
+      "citationCount": 188,
       "links": [
         { "name": "PDF", "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9760098" }
       ],
@@ -131,8 +131,8 @@
       "image": "images/my_papers/PHDMamba.png",
       "doi": "https://ieeexplore.ieee.org/document/11222630/",
       "note": "Hyperspectral Image Classification",
-      "scholarId": "CxKy4lEAAAAJ:FiDNX6EVdGUC",
-      "citationCount": 15,
+      "scholarId": "CxKy4lEAAAAJ:NxmKEeNBbOMC",
+      "citationCount": 17,
       "links": [
         { "name": "PDF", "url": "https://ieeexplore.ieee.org/document/11222630/" },
         { "name": "Code", "url": "https://github.com/YichuXu/PHDMamba" }
@@ -169,8 +169,8 @@
       "image": "images/my_papers/HSANet.png",
       "doi": "https://arxiv.org/abs/2504.15170",
       "note": "Remote Sensing Change Detection",
-      "scholarId": "CxKy4lEAAAAJ:F2UWTTQJPOcC",
-      "citationCount": 12,
+      "scholarId": "CxKy4lEAAAAJ:SnGPuo6Feq8C",
+      "citationCount": 14,
       "links": [
         { "name": "PDF", "url": "https://arxiv.org/abs/2504.15170" },
         { "name": "Code", "url": "https://github.com/ChengxiHAN/HSANet" }
@@ -208,7 +208,7 @@
       "doi": "https://arxiv.org/abs/2605.04635",
       "note": "PCB Defect Inspection",
       "scholarId": "CxKy4lEAAAAJ:3htObqc8RwsC",
-      "citationCount": 0,
+      "citationCount": 1,
       "links": [
         { "name": "PDF", "url": "https://arxiv.org/pdf/2605.04635" },
         { "name": "arXiv", "url": "https://arxiv.org/abs/2605.04635" }
